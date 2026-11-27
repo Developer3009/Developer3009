@@ -1,27 +1,22 @@
 <div align="center">
 
-<!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Divyesh%20Wadibhasme&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full%20Stack%20Developer%20%7C%20React%20%7C%20Next.js%20%7C%20TypeScript&descAlignY=55&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Divyesh%20Wadibhasme&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=36&desc=Full%20Stack%20Developer%20%7C%20React%20%7C%20Next.js%20%7C%20TypeScript%20%7C%20Google%20Cloud&descAlignY=58&descSize=16" width="100%" />
 
-<!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=false&width=600&lines=Full+Stack+Developer+%F0%9F%9A%80;React+%7C+Next.js+%7C+TypeScript+%7C+Node.js;Building+Scalable+Web+Applications+%F0%9F%8C%90;Open+to+Exciting+Opportunities+%F0%9F%92%BC" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+%F0%9F%9A%80;React+%7C+Next.js+%7C+TypeScript+%7C+Node.js;Google+Cloud+Certified+%E2%98%81%EF%B8%8F+Gen+AI+Academy+APAC;Building+Scalable+Web+Apps+%F0%9F%8C%90;Open+to+Exciting+Opportunities+%F0%9F%92%BC" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
-<!-- Social Badges -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Divyesh%20Wadibhasme-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyesh-wadibhasme/)
 [![GitHub](https://img.shields.io/badge/GitHub-Developer3009-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Developer3009)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Now-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=white)](https://github.com/Developer3009/divyeshwadibhasme)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyesh.wadibhasme@gmail.com)
+[![Email](https://img.shields.io/badge/Email-divyeshawdibhasme%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyeshawdibhasme@gmail.com)
+[![Google Cloud](https://img.shields.io/badge/Google_Cloud-Certified-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://certificate.hack2skill.com/claim/f43c3739a3b19ee8be42366f3312a2b09088172e739e8d9c1f833a15d6f53631)
 
 <br/>
 
-<!-- Profile views counter -->
 ![Profile Views](https://komarev.com/ghpvc/?username=Developer3009&label=Profile%20Views&color=0e75b6&style=flat)
 [![GitHub followers](https://img.shields.io/github/followers/Developer3009?label=Followers&style=social)](https://github.com/Developer3009?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/Developer3009?label=Stars&style=social)](https://github.com/Developer3009)
 
 </div>
 
@@ -35,22 +30,24 @@ const divyesh: Developer = {
   location:    "Nagpur, Maharashtra, India 🇮🇳",
   role:        "Full Stack Developer",
   company:     "Resicode Solutions",
-  
+
   currentFocus: [
     "Building scalable full-stack web applications",
     "Crafting pixel-perfect React & Next.js UIs",
-    "Exploring TypeScript & modern web patterns"
+    "Leveraging Google Cloud & Gen AI capabilities"
   ],
-  
+
   techStack: {
-    frontend:   ["React.js", "Next.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "Tailwind CSS"],
-    backend:    ["Node.js", "Express.js", "REST APIs"],
-    database:   ["MongoDB", "Firebase"],
-    tools:      ["Git", "GitHub", "VS Code", "Figma", "Vercel", "Postman"]
+    frontend:  ["React.js", "Next.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "Tailwind CSS"],
+    backend:   ["Node.js", "Express.js", "REST APIs"],
+    database:  ["MongoDB", "Firebase"],
+    cloud:     ["Google Cloud Platform", "Gen AI / Gemini API"],
+    tools:     ["Git", "GitHub", "VS Code", "Figma", "Vercel", "Postman"]
   },
-  
-  openTo:      "Exciting opportunities & open source collaboration",
-  funFact:     "I turn coffee ☕ into clean, maintainable code 🧑‍💻"
+
+  certifications: ["Google Cloud Gen AI Academy APAC 2026 ☁️"],
+  openTo:         "Full Stack / Frontend Developer roles & open source collaboration",
+  funFact:        "I turn coffee ☕ into clean, maintainable code 🧑‍💻"
 };
 ```
 
@@ -75,6 +72,10 @@ const divyesh: Developer = {
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
+### ☁️ Cloud & AI
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_AI-8E44AD?style=for-the-badge&logo=google&logoColor=white)
+
 ### 🧰 Tools & Platforms
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -93,12 +94,60 @@ const divyesh: Developer = {
 
 | Project | Description | Tech Stack | Links |
 |---------|-------------|------------|-------|
-| 🏕️ **Campus Cave** | A web platform for campus-related interactions & student community | JavaScript, React, MongoDB | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/campus-cave) |
-| 🏆 **Indian Olympiad Website** | Official web interface for educational & competitive olympiad events | JavaScript, HTML, CSS | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/indian-olympiad-website) |
-| 🎨 **Ankur Handicraft** | E-commerce web application showcasing handcrafted products | TypeScript, React, Next.js | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/ankur-handicraft) |
-| 🌐 **Portfolio Website** | Personal portfolio website with modern UI/UX design | HTML, CSS, JavaScript | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/port-folio) [![Live](https://img.shields.io/badge/-Live-00C851?style=flat&logo=vercel)](https://github.com/Developer3009) |
+| 🏕️ **Campus Cave** | Web platform for campus-related interactions & student community engagement | JavaScript · React · MongoDB | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/campus-cave) |
+| 🏆 **Indian Olympiad Website** | Official web interface for educational & competitive olympiad events | JavaScript · HTML · CSS | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/indian-olympiad-website) |
+| 🎨 **Ankur Handicraft** | E-commerce web application showcasing handcrafted artisan products | TypeScript · React · Next.js | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/ankur-handicraft) |
+| 🌐 **Portfolio Website** | Personal portfolio with modern UI/UX design | HTML · CSS · JavaScript | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/port-folio) [![Live](https://img.shields.io/badge/-Live-00C851?style=flat&logo=vercel)](https://github.com/Developer3009) |
 
 </div>
+
+---
+
+## 🏆 Certifications
+
+<div align="center">
+
+| Badge | Certification | Issuer | Date | Verify |
+|-------|--------------|--------|------|--------|
+| [![Google Cloud](https://img.shields.io/badge/Google_Cloud-Gen_AI_Academy_APAC-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://certificate.hack2skill.com/claim/f43c3739a3b19ee8be42366f3312a2b09088172e739e8d9c1f833a15d6f53631) | **Google Cloud Gen AI Academy APAC Edition** | Google Cloud × Hack2skill | July 2026 | [![Verify](https://img.shields.io/badge/Verify-Certificate-00C851?style=flat&logo=google)](https://certificate.hack2skill.com/claim/f43c3739a3b19ee8be42366f3312a2b09088172e739e8d9c1f833a15d6f53631) |
+
+</div>
+
+<div align="center">
+
+### 📜 Google Cloud Gen AI Academy APAC — Certificate
+
+<a href="https://certificate.hack2skill.com/claim/f43c3739a3b19ee8be42366f3312a2b09088172e739e8d9c1f833a15d6f53631">
+  <img width="700" alt="Google Cloud Gen AI Academy APAC Certificate" src="https://github.com/user-attachments/assets/4d9e1c76-2025-4f07-b5cc-1db561da394d" />
+</a>
+
+**Credential ID:** `2026H2S07GCGENAIAPACC2-P01921`
+
+</div>
+
+---
+
+## 💼 Professional Experience
+
+<div align="center">
+
+```
+╔══════════════════════════════════════════════════════╗
+║  🏢  Full Stack Developer                             ║
+║  📍  Resicode Solutions                               ║
+║  🛠️   React.js · Next.js · TypeScript · MongoDB       ║
+╚══════════════════════════════════════════════════════╝
+```
+
+</div>
+
+**Key Contributions:**
+- 🔨 Architected and developed responsive full-stack web applications with **React.js & Next.js**
+- 🔒 Built type-safe, production-grade codebases using **TypeScript**
+- 🔗 Designed and consumed **RESTful APIs** with Node.js / Express backends
+- 🗄️ Managed data persistence with **MongoDB** in MERN-stack projects
+- 🎨 Delivered pixel-perfect, cross-browser responsive UIs with **Tailwind CSS**
+- ⚡ Collaborated in agile cycles delivering features from design → deployment
 
 ---
 
@@ -125,7 +174,7 @@ const divyesh: Developer = {
 
 ---
 
-## 🏆 GitHub Trophies
+## 🎯 GitHub Trophies
 
 <div align="center">
 
@@ -135,54 +184,26 @@ const divyesh: Developer = {
 
 ---
 
-## 💼 Professional Experience
+## 💡 What I'm Currently Working On
 
-<details>
-<summary><b>🏢 Full Stack Developer — Resicode Solutions</b></summary>
-
-<br/>
-
-> 🏗️ **Role:** Full Stack Developer  
-> 📍 **Location:** India  
-> 🛠️ **Stack:** React.js · Next.js · TypeScript · Node.js · MongoDB
-
-**Key Contributions:**
-- Architected and developed responsive full-stack web applications with modern React & Next.js
-- Implemented type-safe codebases using TypeScript for large-scale project maintainability
-- Designed and consumed RESTful APIs with Node.js / Express backends
-- Collaborated in agile development cycles delivering production-ready features
-
-</details>
+- 🔭 Building **full-stack SaaS applications** with Next.js App Router & Google Cloud
+- 🌱 Deep-diving into **Gen AI integrations** (Gemini API, Vertex AI)
+- 👯 Looking to collaborate on **open-source React / Next.js projects**
+- 📚 Upskilling in **Google Cloud architecture** and cloud-native development
+- 💬 Ask me about **React, Next.js, TypeScript, MongoDB, Node.js, Google Cloud**
 
 ---
 
-## 🎓 Education
-
-<details>
-<summary><b>📚 Academic Background</b></summary>
-
-<br/>
-
-| Degree | Institution | Location |
-|--------|-------------|----------|
-| 🎓 Computer Science / Engineering | University, Nagpur | Nagpur, Maharashtra, India |
-
-</details>
-
----
-
-## 📈 Coding Activity & Stats
+## 🤝 Open to Opportunities
 
 <div align="center">
 
-```
-📅  Weekly Development Breakdown
+> 🚀 **Actively looking for Full Stack / Frontend Developer roles!**
+> Let's connect if you have an exciting project or opportunity.
 
-TypeScript   ████████████░░░░░░░░   45%
-JavaScript   ████████░░░░░░░░░░░░   30%
-CSS / HTML   █████░░░░░░░░░░░░░░░   18%
-Other        ██░░░░░░░░░░░░░░░░░░    7%
-```
+[![Connect on LinkedIn](https://img.shields.io/badge/🤝%20Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyesh-wadibhasme/)
+[![View GitHub](https://img.shields.io/badge/🐙%20View%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Developer3009)
+[![Send Email](https://img.shields.io/badge/📧%20Send%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyeshawdibhasme@gmail.com)
 
 </div>
 
@@ -196,36 +217,7 @@ Other        ██░░░░░░░░░░░░░░░░░░    7%
 |----------|------|
 | 💼 **LinkedIn** | [linkedin.com/in/divyesh-wadibhasme](https://www.linkedin.com/in/divyesh-wadibhasme/) |
 | 🐙 **GitHub** | [github.com/Developer3009](https://github.com/Developer3009) |
-| 🌐 **Peerlist** | [peerlist.io/deveshwadi](https://peerlist.io/deveshwadi) |
-| 📧 **Email** | divyesh.wadibhasme@gmail.com |
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/Let's%20Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyesh-wadibhasme/)
-
-</div>
-
----
-
-## 💡 What I'm Currently Working On
-
-- 🔭 Building a **full-stack SaaS application** with Next.js App Router
-- 🌱 Deep-diving into **TypeScript advanced patterns** and design principles
-- 👯 Looking to collaborate on **open-source React / Next.js projects**
-- 💬 Ask me about **React, Next.js, TypeScript, MongoDB, Node.js**
-- ⚡ Fun fact: I love clean architecture as much as clean code!
-
----
-
-## 🤝 Open to Opportunities
-
-<div align="center">
-
-> 🚀 **I'm actively looking for Full Stack / Frontend Developer roles!**  
-> If you have an exciting project or opportunity, let's talk!
-
-[![Hire Me](https://img.shields.io/badge/🚀%20Hire%20Me-Open%20to%20Work-00C851?style=for-the-badge)](https://www.linkedin.com/in/divyesh-wadibhasme/)
-[![View Resume](https://img.shields.io/badge/📄%20View%20Resume-Download-FF6B6B?style=for-the-badge)](https://www.linkedin.com/in/divyesh-wadibhasme/)
+| 📧 **Email** | divyeshawdibhasme@gmail.com |
 
 </div>
 
@@ -233,7 +225,6 @@ Other        ██░░░░░░░░░░░░░░░░░░    7%
 
 <div align="center">
 
-<!-- Snake animation -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Developer3009/Developer3009/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Developer3009/Developer3009/output/github-contribution-grid-snake.svg" />
@@ -242,9 +233,8 @@ Other        ██░░░░░░░░░░░░░░░░░░    7%
 
 <br/>
 
-<!-- Footer wave -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />
 
-<i>⭐ Star my repos if you find them helpful! Let's build something amazing together.</i>
+*⭐ Star my repos if you find them helpful! Let's build something amazing together.*
 
 </div>
