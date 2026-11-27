@@ -57,32 +57,26 @@ const divyesh: Developer = {
 
 <div align="center">
 
-### 🎨 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+### 🎨 Frontend — 3D Skill Icons
+[![My Skills](https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind&theme=dark&perline=7)](https://skillicons.dev)
 
 ### ⚙️ Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+[![My Skills](https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,postgres&theme=dark&perline=7)](https://skillicons.dev)
 
-### ☁️ Cloud & AI
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_AI-8E44AD?style=for-the-badge&logo=google&logoColor=white)
+### 🤖 AI / ML & Cloud
+[![My Skills](https://skillicons.dev/icons?i=python,gcp,tensorflow,pytorch,docker&theme=dark&perline=7)](https://skillicons.dev)
 
 ### 🧰 Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+[![My Skills](https://skillicons.dev/icons?i=git,github,vscode,vercel,figma,postman,linux&theme=dark&perline=7)](https://skillicons.dev)
+
+<br/>
+
+<!-- Flat badges for extra detail -->
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6719?style=for-the-badge&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logoColor=white)
+![Gemini AI](https://img.shields.io/badge/Gemini_AI-8E44AD?style=for-the-badge&logo=google&logoColor=white)
 
 </div>
 
@@ -92,12 +86,23 @@ const divyesh: Developer = {
 
 <div align="center">
 
+### 🤖 AI / Machine Learning
+
 | Project | Description | Tech Stack | Links |
 |---------|-------------|------------|-------|
-| 🏕️ **Campus Cave** | Web platform for campus-related interactions & student community engagement | JavaScript · React · MongoDB | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/campus-cave) |
-| 🏆 **Indian Olympiad Website** | Official web interface for educational & competitive olympiad events | JavaScript · HTML · CSS | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/indian-olympiad-website) |
-| 🎨 **Ankur Handicraft** | E-commerce web application showcasing handcrafted artisan products | TypeScript · React · Next.js | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/ankur-handicraft) |
-| 🌐 **Portfolio Website** | Personal portfolio with modern UI/UX design | HTML · CSS · JavaScript | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/port-folio) [![Live](https://img.shields.io/badge/-Live-00C851?style=flat&logo=vercel)](https://github.com/Developer3009) |
+| 🧠 **DocMind Multi-Agent RAG System** | Multi-Agent RAG System with intelligent query routing, specialist agents, citation-based retrieval & reasoning synthesis | Python · LangChain · Ollama · ChromaDB · Streamlit | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/DocMind-Multi-Agenti-RAG-System) |
+| 📈 **Multi-Agent Stock Research Analyst** | Autonomous multi-agent system for in-depth stock research and financial analysis | Python · LangChain · Multi-Agent | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/Multi-Agent-Stock-Research-Analyst) |
+| 🎙️ **AudioVision OCR** | AI-powered OCR & translation system — extracts text from images/camera, corrects errors, translates, analyzes emotions & generates emotion-aware voice output | Python · Neural Speech · OCR · Translation | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/AudioVision-OCR) |
+| 📄 **End-to-End RAG App** | Smart File QA Assistant — upload PDFs, ask questions in natural language, get grounded answers from document passages | Python · LangChain · ChromaDB · Streamlit · OpenRouter | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/End-to-end-RAG-Application-Development-with-LangChain-and-Streamlit) |
+| 🤖 **RAGNAROK Personal AI** | Personal AI assistant powered by RAG architecture | Python · RAG | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/RAGNAROK_PERSONAL_AI) |
+
+### 🏗️ Full Stack & Web
+
+| Project | Description | Tech Stack | Links |
+|---------|-------------|------------|-------|
+| 🩺 **Care Circle Catalyst** | Healthcare-focused full stack web application | TypeScript · React · Next.js | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/Care_Circle_Catalyst) |
+| 🏭 **Smart Factory** | Intelligent factory automation & monitoring system | Python | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/Smart-Factory) |
+| 🔧 **TBM** | Technical backend management system | Python | [![GitHub](https://img.shields.io/badge/-Repo-181717?style=flat&logo=github)](https://github.com/Developer3009/TBM) |
 
 </div>
 
@@ -154,6 +159,13 @@ const divyesh: Developer = {
 ## 📊 GitHub Analytics
 
 <div align="center">
+
+### 🧊 3D Isometric Contribution Calendar
+> *Auto-generated every 8 hours via GitHub Actions*
+
+<img src="./profile-3d-contrib/profile-night-rainbow.png" width="100%" alt="3D Contribution Calendar" />
+
+<br/>
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Developer3009&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117" />
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Developer3009&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117" />
